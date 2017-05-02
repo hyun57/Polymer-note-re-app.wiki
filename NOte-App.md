@@ -25,22 +25,29 @@ DB : Sqlite3<BR>
 영감도 주고 노트앱을 쓸 때 있으면 좋을 꺼같은 기능들
 
 ### 1. 스티커 메모
+![main](https://github.com/hyun57/Polymer-note-re-app/blob/master/images/logo.jpg)
 각종 기능 소개에 앞서 기능들을 이용해 생각한 정보를 노트앱에 저장할 때까지 임시로 써놓을 수 있는 메모
 my-app 에 iframe처럼 포멧은 두고 내용만 바뀌고 있으므로 my-app에 스티커 메모를 태그로 넣어 놓았습니다.
 text area 태그 이기 때문에 쓰는 만큼 스크롤바가 생기며 늘어나고 아래 크기 조절 칸으로 크기도 조절할 수 있습니다.
 
 ### 2.  날씨
+![main](https://github.com/hyun57/Polymer-note-re-app/blob/master/images/logo.jpg)
+
 좌측 하단에 상시 위치
 한 주의 날씨를 한눈에 확인 가능
 웹컴포넌트 사이트의 Paper-weather을 이용하였음
 
 ### 3. Home 버튼
+![main](https://github.com/hyun57/Polymer-note-re-app/blob/master/images/logo.jpg)
+
 웹, 앱 어플을 사용하는 사용자 입장을 생각하여 Home 버튼이 있으면 프로그램이 어떤 안정감을 가진다고 생각하였음
 현재 대부분 로고를 누르거나 Home 버튼을 만들어 사용자가 쓸 수 있게 해놓았음
 현재 홈은 memories 창이기 때문에 Home을 누르면 해당 링크로 가짐
 로고도 누르면 Home의 기능을 가지게 해두었음
 
 ### 4. 달력
+![main](https://github.com/hyun57/Polymer-note-re-app/blob/master/images/logo.jpg)
+
 모든 계획과 현재의 일정관리에 근간이 되는 달력
 paper 시리즈 중 하나로 몇번의 클릭으로 모든 날짜를 확인할 수 있다.
 교수님도 노트어플에 사용할 정도로 매우 유용하게 때문에 가장 깔끔한 paper-date-picker 로 기능을 추가하였음

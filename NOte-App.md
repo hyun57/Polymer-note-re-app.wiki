@@ -26,7 +26,8 @@ DB : Sqlite3<BR>
 영감도 주고 노트앱을 쓸 때 있으면 좋을 꺼같은 기능들
 
 ### 1. 스티커 메모
-![main](https://github.com/hyun57/Polymer-note-re-app/blob/master/images/main.jpg)
+![main](https://github.com/hyun57/Polymer-note-re-app/blob/master/images/main.png)
+우측 하단
 각종 기능 소개에 앞서 기능들을 이용해 생각한 정보를 노트앱에 저장할 때까지 임시로 써놓을 수 있는 메모
 my-app 에 iframe처럼 포멧은 두고 내용만 바뀌고 있으므로 my-app에 스티커 메모를 태그로 넣어 놓았습니다.
 text area 태그 이기 때문에 쓰는 만큼 스크롤바가 생기며 늘어나고 아래 크기 조절 칸으로 크기도 조절할 수 있습니다.

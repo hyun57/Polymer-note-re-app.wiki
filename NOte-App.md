@@ -9,7 +9,7 @@ Backend : express<BR>
 DB : Sqlite3<BR>
 
 평소 눈이 피곤한 이용자들을 위해 안정감있는 숲에서 볼 수 있는 색상으로 바꾸었습니다.
-![main](https://github.com/hyun57/Polymer-note-re-app/images/main.png)
+![main](https://github.com/hyun57/Polymer-note-re-app/blob/master/images/logo.jpg)
 ## 2. function
 
 * **save** 

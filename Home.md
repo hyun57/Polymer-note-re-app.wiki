@@ -1,9 +1,8 @@
-# web polymer note app
 2013040888 임승현
 
 
 ## 1. Introdution
-web and app note app
+노트어플
 note를 쓰고 저장할 수 있습니다. can save
 
 ## 2. function

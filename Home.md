@@ -1,6 +1,6 @@
 # web polymer note app
-### 2013040888 임승현
-[![Build Status]
+2013040888 임승현
+
 
 ## 1. Introdution
 web and app note app
@@ -8,8 +8,8 @@ note를 쓰고 저장할 수 있습니다. can save
 
 ## 2. function
 
-* **save** note앱의 필수 결정체
-* **노트의 날짜 기록** 중요한 기본기능
+* **save** 
+* **노트의 날짜 기록** 
 
 * 모든 기능이 왼쪽 사이드바에 있는 것을 iBM Toolbar를 이용하여 메인 메모기능은 좌측에 메모기능을 도와주는 추가기능들은 우측에 일자로 표시되게 하였음
 ***

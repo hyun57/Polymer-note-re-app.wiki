@@ -4,9 +4,9 @@
 ## 1. Introdution
 note를 쓰고 저장할 수 있습니다.
 
-Frontend : Polymer
-Backend : express
-DB : Sqlite3
+Frontend : Polymer<BR>
+Backend : express<BR>
+DB : Sqlite3<BR>
 
 평소 눈이 피곤한 이용자들을 위해 안정감있는 숲에서 볼 수 있는 색상으로 바꾸었습니다.
 
